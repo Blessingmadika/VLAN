@@ -83,7 +83,9 @@ exit
 end
 write memory
 ```
-
+![image alt](https://github.com/Blessingmadika/VLAN/blob/bb7124f9af74a76ac38df9f4becc5ff39aacbb4e/Screenshot%202026-12-07%20183900.png)
+![image alt](https://github.com/Blessingmadika/VLAN/blob/bb7124f9af74a76ac38df9f4becc5ff39aacbb4e/Screenshot%202026-12-07%20184008.png)
+![image alt](https://github.com/Blessingmadika/VLAN/blob/bb7124f9af74a76ac38df9f4becc5ff39aacbb4e/Screenshot%202026-12-07%20184148.png)
 ### Trunk Verification
 
 The following Cisco IOS commands are used to verify the trunk configuration:
