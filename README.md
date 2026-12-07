@@ -85,7 +85,7 @@ write memory
 ```
 ![image alt](https://github.com/Blessingmadika/VLAN/blob/bb7124f9af74a76ac38df9f4becc5ff39aacbb4e/Screenshot%202026-12-07%20183900.png)
 ![image alt](https://github.com/Blessingmadika/VLAN/blob/bb7124f9af74a76ac38df9f4becc5ff39aacbb4e/Screenshot%202026-12-07%20184008.png)
-![image alt](https://github.com/Blessingmadika/VLAN/blob/bb7124f9af74a76ac38df9f4becc5ff39aacbb4e/Screenshot%202026-12-07%20184148.png)
+
 ### Trunk Verification
 
 The following Cisco IOS commands are used to verify the trunk configuration:
@@ -118,7 +118,9 @@ show running-config
 | Operational Status | Trunking |
 | Native VLAN | 999 |
 | Allowed VLANs | 10, 20, 30 |
-
+![image alt](https://github.com/Blessingmadika/VLAN/blob/bb7124f9af74a76ac38df9f4becc5ff39aacbb4e/Screenshot%202026-12-07%20184148.png)
+![image alt](https://github.com/Blessingmadika/VLAN/blob/1bff2724ecf4b46f3ff7f02470746e3917616966/Screenshot%202026-12-07%20184319.png)
+![image alt](https://github.com/Blessingmadika/VLAN/blob/1bff2724ecf4b46f3ff7f02470746e3917616966/Screenshot%202026-12-07%20184438.png)
 ### Network Security Considerations
 
 - Only required departmental VLANs are permitted across the trunk.
