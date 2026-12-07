@@ -5,6 +5,7 @@
 Configure an IEEE 802.1Q trunk link between Cisco Switch 1 (SW1) and Cisco Switch 2 (SW2) to enable communication between departmental VLANs across both switches.
 
 The trunk connection is configured to carry only the required departmental VLANs while using VLAN 999 as the native VLAN to support network segmentation and improve Layer 2 security.
+![image alt]( https://github.com/Blessingmadika/VLAN/blob/eef8084c6caf8446101aa9221f4cd9b5d36e5de9/Screenshot%202026-12-07%20183638.png  )
 
 ### VLAN Configuration
 
